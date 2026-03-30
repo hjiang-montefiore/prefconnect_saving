@@ -1,0 +1,28 @@
+# ══════════════════════════════════════════════════════════════════════
+# CREDENTIALS — NEVER COMMIT THESE
+# ══════════════════════════════════════════════════════════════════════
+config.yml
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Shiny logs
+*.log
+rsconnect/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Output files
+*.xlsx
+*.csv
+
+# Temp files
+~$*
+*.tmp
